@@ -1,0 +1,155 @@
+<resources>
+    <string name="app_name">PocketLedger</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_summary">Summary</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_add_expense">Add Expense</string>
+    <string name="nav_edit_expense">Edit Expense</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_food">Food</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_bills">Bills</string>
+    <string name="category_other">Other</string>
+
+    <!-- Home Screen -->
+    <string name="home_today_spending">Today\'s Spending</string>
+    <string name="home_monthly_budget">Monthly Budget</string>
+    <string name="home_budget_left">%1$s remaining this month</string>
+    <string name="home_budget_over">Over budget by %1$s</string>
+    <string name="home_budget_crossed_title">Monthly Budget Exceeded</string>
+    <string name="home_budget_crossed_desc">You have spent %1$s out of your %2$s limit this month.</string>
+    <string name="home_budget_near_title">Approaching Budget Limit</string>
+    <string name="home_budget_near_desc">You\'ve used %1$d%% of your monthly budget.</string>
+    <string name="home_search_placeholder">Search notes or categories…</string>
+    <string name="home_clear_search">Clear search</string>
+    <string name="home_filter_today">Today</string>
+    <string name="home_filter_week">This Week</string>
+    <string name="home_filter_month">This Month</string>
+    <string name="home_filter_all">All</string>
+    <string name="home_filter_custom_date">Pick Date</string>
+    <string name="home_empty_today_title">No expenses logged today</string>
+    <string name="home_empty_today_subtitle">Tap Add Expense below to record a purchase in seconds.</string>
+    <string name="home_empty_filtered_title">No matching expenses</string>
+    <string name="home_empty_filtered_subtitle">Try clearing your search or choosing a different category or date.</string>
+    <string name="home_reset_filters">Reset Filters</string>
+    <string name="home_delete_title">Delete Expense?</string>
+    <string name="home_delete_message">Remove %1$s (%2$s) from your records? This cannot be undone.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_ok">OK</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete_expense">Delete expense</string>
+    <string name="cd_edit_expense">Edit expense</string>
+    <string name="cd_empty_illustration">Tidy pocket ledger illustration</string>
+
+    <!-- Add / Edit Expense Screen -->
+    <string name="add_amount_label">Amount</string>
+    <string name="add_amount_placeholder">0.00</string>
+    <string name="add_amount_error">Please enter a valid amount greater than 0</string>
+    <string name="add_category_label">Category</string>
+    <string name="add_date_label">Date</string>
+    <string name="add_date_today">Today</string>
+    <string name="add_date_yesterday">Yesterday</string>
+    <string name="add_note_label">Note (optional)</string>
+    <string name="add_note_placeholder">What was this expense for?</string>
+    <string name="add_save_button">Save Expense</string>
+    <string name="add_update_button">Update Expense</string>
+    <string name="add_delete_button">Delete Expense</string>
+    <string name="add_saved_snackbar">Expense saved</string>
+    <string name="add_updated_snackbar">Expense updated</string>
+    <string name="add_deleted_snackbar">Expense deleted</string>
+
+    <!-- Summary Screen -->
+    <string name="summary_title">Monthly Summary</string>
+    <string name="summary_total_spent">Total Spent</string>
+    <string name="summary_daily_avg">Daily Avg</string>
+    <string name="summary_transactions">Entries</string>
+    <string name="summary_top_category">Top Category</string>
+    <string name="summary_chart_donut">Pie Chart</string>
+    <string name="summary_chart_bar">Bar Chart</string>
+    <string name="summary_category_breakdown">Spending by Category</string>
+    <string name="summary_no_data_title">No spending this month</string>
+    <string name="summary_no_data_subtitle">Add expenses to see your visual breakdown and trends.</string>
+    <string name="summary_export_pdf">Save PDF</string>
+    <string name="summary_share_pdf">Share PDF</string>
+    <string name="summary_prev_month">Previous month</string>
+    <string name="summary_next_month">Next month</string>
+    <string name="pdf_export_success">PDF report saved successfully</string>
+    <string name="pdf_export_error">Could not export PDF report</string>
+    <string name="pdf_share_chooser">Share Expense Report</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_budget_section">Monthly Budget</string>
+    <string name="settings_budget_label">Monthly spending limit</string>
+    <string name="settings_budget_helper">Get alerted right away when your monthly spending crosses this amount.</string>
+    <string name="settings_budget_saved">Monthly budget updated</string>
+    <string name="settings_budget_invalid">Enter a valid budget amount</string>
+    <string name="settings_reminders_section">Smart Reminders</string>
+    <string name="settings_notifications_permission_title">Notifications are turned off</string>
+    <string name="settings_notifications_permission_desc">Allow notifications so daily reminders, monthly reviews, and budget alerts can reach you.</string>
+    <string name="settings_notifications_enable">Allow Notifications</string>
+    <string name="settings_daily_reminder_title">Daily Expense Reminder</string>
+    <string name="settings_daily_reminder_desc">Friendly nudge each evening to log your expenses</string>
+    <string name="settings_daily_time_label">Reminder time</string>
+    <string name="settings_monthly_reminder_title">Monthly Budget Review</string>
+    <string name="settings_monthly_reminder_desc">Review your spending summary and refresh your budget</string>
+    <string name="settings_monthly_day_label">Review day of month</string>
+    <string name="settings_appearance_section">Appearance &amp; Currency</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_currency_label">Currency</string>
+    <string name="settings_export_section">Reports &amp; Export</string>
+    <string name="settings_export_desc">Generate a clean PDF summary of this month\'s expenses to save or share.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_daily_name">Daily Expense Reminders</string>
+    <string name="notif_channel_daily_desc">Daily reminder to log your spending</string>
+    <string name="notif_channel_monthly_name">Monthly Budget Reviews</string>
+    <string name="notif_channel_monthly_desc">Monthly reminder to review your budget summary</string>
+    <string name="notif_channel_budget_name">Budget Limit Alerts</string>
+    <string name="notif_channel_budget_desc">Alerts when spending crosses your monthly budget</string>
+
+    <!-- Security & Biometric Authentication -->
+    <string name="settings_security_section">Security &amp; App Lock</string>
+    <string name="settings_biometric_title">Biometric App Lock</string>
+    <string name="settings_biometric_desc">Require fingerprint or face ID when opening PocketLedger</string>
+    <string name="settings_biometric_fallback_title">Device PIN / Pattern Fallback</string>
+    <string name="settings_biometric_fallback_desc">Allow unlocking with your phone\'s screen lock if biometrics fail</string>
+    <string name="settings_fallback_pin_title">Fallback App PIN</string>
+    <string name="settings_fallback_pin_set">Set 4-digit PIN</string>
+    <string name="settings_fallback_pin_change">Change PIN</string>
+    <string name="settings_fallback_pin_clear">Remove PIN</string>
+    <string name="settings_fallback_pin_desc_unset">Add an optional 4-digit backup PIN for quick fallback access</string>
+    <string name="settings_fallback_pin_desc_set">4-digit backup PIN is active as a fallback unlock method</string>
+    <string name="settings_biometric_status_ready">Fingerprint / Face ID ready on this device</string>
+    <string name="settings_biometric_status_device_only">Biometric not enrolled — device lock or fallback PIN available</string>
+    <string name="settings_biometric_status_pin_only">Biometric hardware unavailable — use Fallback App PIN</string>
+    <string name="lock_screen_title">PocketLedger is Locked</string>
+    <string name="lock_screen_subtitle">Verify your identity to view your expenses and budget.</string>
+    <string name="lock_unlock_biometric">Unlock with Fingerprint / Face ID</string>
+    <string name="lock_use_fallback_pin">Use Fallback PIN</string>
+    <string name="lock_pin_prompt">Enter your 4-digit fallback PIN</string>
+    <string name="lock_pin_wrong">Incorrect PIN. Please try again.</string>
+    <string name="biometric_prompt_title">Unlock PocketLedger</string>
+    <string name="biometric_prompt_subtitle">Confirm your fingerprint or face ID to continue</string>
+    <string name="biometric_prompt_negative">Cancel</string>
+    <string name="biometric_enable_title">Enable Biometric Lock</string>
+    <string name="biometric_enable_subtitle">Verify your identity to turn on App Lock</string>
+    <string name="pin_dialog_title">Set 4-Digit Fallback PIN</string>
+    <string name="pin_dialog_hint">Enter 4 digits</string>
+    <string name="pin_dialog_confirm_hint">Confirm 4 digits</string>
+    <string name="pin_dialog_mismatch">PINs do not match</string>
+    <string name="pin_dialog_length">PIN must be exactly 4 digits</string>
+    <string name="pin_saved_snackbar">Fallback PIN saved</string>
+    <string name="pin_removed_snackbar">Fallback PIN removed</string>
+</resources>
